@@ -8,3 +8,7 @@ wish lines appearing one by one, and fireworks at the end.
 the page greets that person by name.
 
 Made with ❤️ by Ram. Single self-contained `index.html`, no build step.
+
+**Music:** a 5-song Christmas playlist (Jingle Bells, We Wish You a Merry
+Christmas, Deck the Halls, Joy to the World, Silent Night) plays one after
+another, with ⏮ / ⏭ controls and a mute button.
