@@ -12,3 +12,7 @@ Made with ❤️ by Ram. Single self-contained `index.html`, no build step.
 **Music:** a 5-song Christmas playlist (Jingle Bells, We Wish You a Merry
 Christmas, Deck the Halls, Joy to the World, Silent Night) plays one after
 another, with ⏮ / ⏭ controls and a mute button.
+
+Wishes are bilingual (English + Malayalam), Santa rides his sleigh across
+the sky twice during the animation, and the layout is responsive for
+phones (portrait and landscape).
